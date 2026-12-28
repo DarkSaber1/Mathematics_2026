@@ -79,21 +79,27 @@ This matches $f'(x) = (x - 1)(x + 2)$ exactly.
 ---
 
 #### Step 4: Compare the Specific Graph of $g(x)$ with the Qualitative Sketch
-Because $g'(x) = f'(x)$, $g(x)$ shares the exact same monotonicity, inflection $x$-coordinate, and extrema $x$-coordinates as our qualitative sketch—now anchored at specific $y$-values (fixing the integration constant to $C = 0$, so $g(0) = 0$):
+Because $g'(x) = f'(x)$, $g(x)$ shares the exact same monotonicity, inflection $x$-coordinate, and extrema $x$-coordinates as our qualitative sketch—now anchored at specific $y$-values (fixing the integration constant to $C = 0$, so $g(0) = 0$).
 
-- **Local maximum:**
-  $$
-  g(-2) = \frac{(-2)^3}{3} + \frac{(-2)^2}{2} - 2(-2) = -\frac{8}{3} + 2 + 4 = \frac{10}{3} \approx 3.333 \implies \left(-2, \frac{10}{3}\right)
-  $$
-- **Local minimum:**
-  $$
-  g(1) = \frac{1^3}{3} + \frac{1^2}{2} - 2(1) = \frac{1}{3} + \frac{1}{2} - 2 = -\frac{7}{6} \approx -1.167 \implies \left(1, -\frac{7}{6}\right)
-  $$
-- **Inflection point:**
-  $$
-  g\!\left(-\frac{1}{2}\right) = -\frac{1}{24} + \frac{1}{8} + 1 = \frac{13}{12} \approx 1.083 \implies \left(-\frac{1}{2}, \frac{13}{12}\right)
-  $$
-- **$y$-intercept:** $g(0) = 0 \implies (0, 0)$.
+**Local maximum:**
+
+$$
+g(-2) = \frac{(-2)^3}{3} + \frac{(-2)^2}{2} - 2(-2) = -\frac{8}{3} + 2 + 4 = \frac{10}{3} \approx 3.333 \implies \left(-2, \frac{10}{3}\right)
+$$
+
+**Local minimum:**
+
+$$
+g(1) = \frac{1^3}{3} + \frac{1^2}{2} - 2(1) = \frac{1}{3} + \frac{1}{2} - 2 = -\frac{7}{6} \approx -1.167 \implies \left(1, -\frac{7}{6}\right)
+$$
+
+**Inflection point:**
+
+$$
+g\!\left(-\frac{1}{2}\right) = -\frac{1}{24} + \frac{1}{8} + 1 = \frac{13}{12} \approx 1.083 \implies \left(-\frac{1}{2}, \frac{13}{12}\right)
+$$
+
+**$y$-intercept:** $g(0) = 0 \implies (0, 0)$.
 
 ---
 

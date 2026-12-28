@@ -29,18 +29,21 @@ $$
 ---
 
 #### Step 2: Asymptotes
-1. **Vertical asymptotes:** Check the one-sided limits at $x = -1$ and $x = 1$:
+1. **Vertical asymptotes:** Check the one-sided limits at $x = -1$ and $x = 1$.
 
-   - At $x = -1$:
-     $$
-     \lim_{x\to -1^-} \frac{1}{(x-1)(x+1)} = \frac{1}{(-2)(0^-)} = +\infty, \qquad \lim_{x\to -1^+} \frac{1}{(x-1)(x+1)} = \frac{1}{(-2)(0^+)} = -\infty.
-     $$
-   - At $x = 1$:
-     $$
-     \lim_{x\to 1^-} \frac{1}{(x-1)(x+1)} = \frac{1}{(0^-)(2)} = -\infty, \qquad \lim_{x\to 1^+} \frac{1}{(x-1)(x+1)} = \frac{1}{(0^+)(2)} = +\infty.
-     $$
+At $x = -1$:
 
-   Thus, the vertical asymptotes are **$x = -1$** and **$x = 1$**.
+$$
+\lim_{x\to -1^-} \frac{1}{(x-1)(x+1)} = \frac{1}{(-2)(0^-)} = +\infty, \qquad \lim_{x\to -1^+} \frac{1}{(x-1)(x+1)} = \frac{1}{(-2)(0^+)} = -\infty.
+$$
+
+At $x = 1$:
+
+$$
+\lim_{x\to 1^-} \frac{1}{(x-1)(x+1)} = \frac{1}{(0^-)(2)} = -\infty, \qquad \lim_{x\to 1^+} \frac{1}{(x-1)(x+1)} = \frac{1}{(0^+)(2)} = +\infty.
+$$
+
+Thus, the vertical asymptotes are **$x = -1$** and **$x = 1$**.
 
 2. **Horizontal asymptote:** Evaluate the limits as $x \to \pm\infty$:
 
@@ -48,7 +51,7 @@ $$
 \lim_{x\to \pm\infty} \frac{1}{x^2 - 1} = 0.
 $$
 
-   Thus, the horizontal asymptote is **$y = 0$** (the $x$-axis).
+Thus, the horizontal asymptote is **$y = 0$** (the $x$-axis).
 
 ---
 
