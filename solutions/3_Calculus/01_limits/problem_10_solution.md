@@ -4,11 +4,7 @@
 Find $a$ so that
 
 $$
-f(x) =
-\begin{cases}
-ax + 1, & x < 2, \\
-x^2 - 1, & x \ge 2
-\end{cases}
+f(x) = \begin{cases} ax + 1, & x < 2 \\ x^2 - 1, & x \ge 2 \end{cases}
 $$
 
 is continuous at $x = 2$. Explicitly compare the left-hand limit, right-hand limit, and function value.
@@ -31,21 +27,24 @@ Here, $c = 2$.
 
 1. **Function value at $x = 2$:**
    Since $x = 2$ satisfies the condition $x \ge 2$, we use the second branch $x^2 - 1$:
-   $$
-   f(2) = 2^2 - 1 = 4 - 1 = 3.
-   $$
+
+$$
+f(2) = 2^2 - 1 = 4 - 1 = 3.
+$$
 
 2. **Right-hand limit as $x \to 2^+$:**
    For $x > 2$, we use the branch $x^2 - 1$:
-   $$
-   \lim_{x\to 2^+} f(x) = \lim_{x\to 2^+} (x^2 - 1) = 2^2 - 1 = 3.
-   $$
+
+$$
+\lim_{x\to 2^+} f(x) = \lim_{x\to 2^+} (x^2 - 1) = 2^2 - 1 = 3.
+$$
 
 3. **Left-hand limit as $x \to 2^-$:**
    For $x < 2$, we use the branch $ax + 1$:
-   $$
-   \lim_{x\to 2^-} f(x) = \lim_{x\to 2^-} (ax + 1) = 2a + 1.
-   $$
+
+$$
+\lim_{x\to 2^-} f(x) = \lim_{x\to 2^-} (ax + 1) = 2a + 1.
+$$
 
 ---
 
@@ -81,6 +80,7 @@ Since all three quantities equal $3$, the function $f(x)$ is continuous at $x = 
 ---
 
 ### Final Result
+
 $$
 a = 1
 $$
